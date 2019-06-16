@@ -1,5 +1,6 @@
-OSMC Install
-Setep 1 . instal OSMC
+OSMC with tvheadend and oscam for PVU
+
+Step 1 . instal OSMC
 
 Step 2. Log using osmc user and osmc password
 
