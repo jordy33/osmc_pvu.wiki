@@ -1,6 +1,8 @@
 OSMC Install
 Setep 1 . instal OSMC
+
 Step 2. Log using osmc user and osmc password
+
 Step 3. Install dependecies
 ```
 sudo apt install gettext
@@ -10,6 +12,7 @@ sudo apt install build-essential git pkg-config libssl-dev bzip2 wget libavahi-c
 sudo apt-get install libpcre3-dev
 sudo apt install dvb-apps libva-dev libva-drm1 libva-x11-1
 ```
+
 Step 4. Compile Tvheadnend
 ```
 mkdir soft
