@@ -14,6 +14,7 @@ sudo apt-get install libpcre3-dev
 sudo apt install dvb-apps libva-dev libva-drm1 libva-x11-1
 ```
 
+
 Step 4. Compile Tvheadnend
 ```
 mkdir soft
@@ -29,4 +30,10 @@ Go to .. and look for package package, install with the following line:
 ```
 cd ..
 sudo dpkg -i tvheadend_4.3_armhf.deb
+```
+
+Enter Tvheadend http://192.168.1.91:9981
+```
+Configuration/General/Base:User interfase level: Expert
+(Cas) Menu should appear
 ```
