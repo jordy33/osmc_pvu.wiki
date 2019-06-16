@@ -8,9 +8,15 @@ sudo apt-get install libssl-dev
 sudo apt install cmake
 sudo apt install build-essential git pkg-config libssl-dev bzip2 wget libavahi-client-dev zlib1g-dev libavcodec-dev libavutil-dev libavformat-dev libswscale-dev libavresample-dev gettext cmake libiconv-hook-dev liburiparser-dev debhelper libcurl4-gnutls-dev python-minimal
 sudo apt-get install libpcre3-dev
+sudo apt install dvb-apps libva-dev libva-drm1 libva-x11-1
 ```
 Step 4. Compile Tvheadnend
 ```
 mkdir soft
 cd soft
+git clone https://github.com/tvheadend/tvheadend 
+cd tvheadend
+git checkout v4.3
+./configure
+sudo AUTOBUILD_CONFIGURE_EXTRA=--disable-libx265\ --disable-pie\ --disable-libvpx  ./Autobuild.sh
 ```
