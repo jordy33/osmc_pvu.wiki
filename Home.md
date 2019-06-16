@@ -24,3 +24,9 @@ git checkout v4.3
 ./configure
 sudo AUTOBUILD_CONFIGURE_EXTRA=--disable-libx265\ --disable-pie\ --disable-libvpx  ./Autobuild.sh
 ```
+
+Go to .. and look for package package, install with the following line:
+```
+cd ..
+sudo dpkg -i tvheadend_4.3_armhf.deb
+```
