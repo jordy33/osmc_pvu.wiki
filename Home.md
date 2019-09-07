@@ -155,7 +155,7 @@ sudo apt-get install vim
 sudo vim /etc/init.d/oscam
 ```
 Insert the following code
-Chang3 DAEMON OPTS under -c the pertinent directory
+
 ```
 #!/bin/sh
 ### BEGIN INIT INFO
@@ -170,7 +170,7 @@ Chang3 DAEMON OPTS under -c the pertinent directory
 
 DAEMON=/usr/local/bin/oscam
 PIDFILE=/var/run/oscam.pid
-DAEMON_OPTS="-p 4096 -r 2 -B ${PIDFILE} -c /home/osmc/oscam -t /tmp/.oscam"
+DAEMON_OPTS="-p 4096 -r 2 -B ${PIDFILE} -t /tmp/.oscam"
 
 test -x ${DAEMON} || exit 0
 
@@ -202,10 +202,6 @@ case "$1" in
     exit 1
     ;;
 esac
-```
-Create oscam config directory
-```
-mkdir /home/osmc/oscam
 ```
 To “enable” the script and the starting up of oscam on reboot, use the following commands on Ubuntu/Debian:
 ```
