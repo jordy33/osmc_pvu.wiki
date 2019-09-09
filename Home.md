@@ -17,11 +17,10 @@ sudo apt install dvb-apps libva-dev libva-drm1 libva-x11-1
 
 Step 4. Compile Tvheadnend
 ```
-mkdir soft
-cd soft
-git clone https://github.com/tvheadend/tvheadend 
+cd ~
+git clone https://github.com/joeusercz/tvheadend/
 cd tvheadend
-git checkout v4.3
+git checkout extended_cw
 ./configure
 sudo AUTOBUILD_CONFIGURE_EXTRA=--disable-libx265\ --disable-pie\ --disable-libvpx  ./Autobuild.sh
 ```
@@ -29,7 +28,7 @@ sudo AUTOBUILD_CONFIGURE_EXTRA=--disable-libx265\ --disable-pie\ --disable-libvp
 Go to .. and look for package package, install with the following line:
 ```
 cd ..
-sudo dpkg -i tvheadend_4.3_armhf.deb
+sudo dpkg -i tvheadend_4*.deb
 ```
 
 Compile/Install OSCAM-EMU
@@ -70,7 +69,7 @@ waitforcards                  = 0
 preferlocalcards              = 1
 lb_mode                       = 1
 lb_save                       = 100
-lb_savepath                   = /usr/local/etc/
+lb_savepath                   = /home/jordy/.oscam/oscam.stat
 lb_auto_timeout_t             = 26000
 
 [cache]
@@ -116,7 +115,7 @@ auprovid                      = 000E00
 [reader]
 label                         = SoftCam.Key
 protocol                      = constcw
-device                        = /usr/local/etc/SoftCam.Key
+device                        = /home/jordy/.oscam/SoftCam.Key
 caid                          = 0D00,0D02,090F,0500,1801,0604,2600,FFFF,0E00,4AE1,1010
 ident                         = 1801:000000,001101;0604:000000;2600:000000;FFFF:000000;0E00:000000;4AE1:000000;1010:000000
 group                         = 1
@@ -170,7 +169,7 @@ Insert the following code
 
 DAEMON=/usr/local/bin/oscam
 PIDFILE=/var/run/oscam.pid
-DAEMON_OPTS="-p 4096 -r 2 -B ${PIDFILE} -t /tmp/.oscam"
+DAEMON_OPTS="-p 4096 -r 2 -B ${PIDFILE} -c /home/jordy/.oscam -t /tmp/.oscam"
 
 test -x ${DAEMON} || exit 0
 
