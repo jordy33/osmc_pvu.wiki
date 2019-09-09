@@ -51,7 +51,7 @@ cd Distribution
 mv oscam-1.20_svn11505-791-x86_64-linux-gnu-ssl ./oscam
 sudo cp ./oscam /usr/local/bin/oscam
 ```
-Create in: /usr/local/etc the following files:
+Create a directory in: /home/jordy/.oscam and insert the following files:
 
 oscam.conf
 ```
